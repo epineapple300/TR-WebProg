@@ -1,0 +1,87 @@
+.gallery{
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.gallery h2{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 40px;
+    letter-spacing:6px;
+    font-weight: 100;
+    margin-bottom: 25px;
+}
+
+.gallery span{
+    font-family: 'Montserrat', sans-serif;
+    display: block;
+    margin-bottom: 50px;
+    letter-spacing: 5px;
+    font-size: 12px;
+    color:#777;
+    text-transform: uppercase;
+}
+
+.gallery-container{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:40px;
+}
+
+.gallery-card{
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.gallery-card img{
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+
+    filter: grayscale(100%);
+    transition: all 0.5s ease;
+}
+
+.gallery-card:hover img{
+    filter: grayscale(0%);
+    transform: scale(1.05);
+}
+
+.gallery-card h3{
+    margin-top: 25px;
+    font-family: 'Montserrat', sans-serif;
+    letter-spacing:5px;
+    font-weight: 100;
+}
+
+.gallery-card p{
+    font-family: 'Montserrat', sans-serif;
+    margin-top: 15px;
+    letter-spacing: 3px;
+    font-size: 12px;
+    color:#888;
+}
+
+.gallery-card span{
+    display:block;
+    margin-top:20px;
+    font-size:30px;
+    color:#999;
+}
+
+.gallery button{
+    margin-top: 10px;
+    padding:18px 45px;
+    border:none;
+    background:#8e8881;
+    color:white;
+    letter-spacing:3px;
+    cursor:pointer;
+    transition: 0.3s;
+}
+
+.gallery button:hover{
+    color:#8e8881;
+    background:white;
+    letter-spacing:3px;
+    cursor:pointer;
+}

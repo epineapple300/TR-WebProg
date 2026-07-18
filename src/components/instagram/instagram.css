@@ -1,0 +1,116 @@
+.instagram{
+    padding: 80px 8%;
+    text-align:center;
+}
+
+.instagram h2{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 30px;
+    font-weight: 50;
+    letter-spacing: 5px;
+    margin-bottom: 15px;
+}
+
+.instagram p{
+    font-family: 'Montserrat', sans-serif;
+    color:#777;
+    margin-top: 25px;
+    margin-bottom: 50px;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.instagram-card{
+    display: flex;
+    justify-content: center;
+}
+
+.instagram-grid{
+    display:flex;
+    gap: 10px;
+    overflow-x:auto;
+    -ms-overflow-style:none;
+    scrollbar-width:none;
+}
+
+.instagram-grid img{
+    width:250px;
+    height:250px;
+    object-fit:cover;
+    flex-shrink:0;
+}
+
+.instagram-grid::-webkit-scrollbar{
+    display:none;
+}
+
+.instagram .arrows {
+    display: flex;
+    justify-content: space-between;
+    width: 1000px;
+    margin: 20px auto 0;
+    font-size: 30px;
+    color: #999;
+}
+
+.instagram-content{
+    display:flex;
+    justify-content:center;
+    gap: 50px;
+    margin-top: 70px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width: 220px;
+    height: 150px;
+    padding: 35px;
+    background: #8e8881;
+    border-radius:20px;
+
+    text-align:center;
+    text-decoration:none;
+    color: white;
+
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card i{
+    color: white;
+    font-size:2rem;
+    margin-bottom: 10px;
+}
+
+.card h3{
+    font-size: 10px;
+    font-family: 'Montserrat', sans-serif;
+    letter-spacing: 5px;
+    font-weight: 100 !important;
+    margin-bottom: 10px;
+}
+
+.card button{
+    padding: 5px 10px;
+    border-radius: 8px;
+    letter-spacing: 1px !important;
+    font-size: 12px;
+    color: #777;
+    background-color: white;
+    border: 0px solid;
+}
+
+.card button:hover{
+    cursor: pointer;
+}
+
+.Copyright p{
+    font-size: 15px;
+    font-family: "Playfair Display", serif;
+    letter-spacing: 1px;
+    color: #7e7c7a92;
+    margin-top: 80px;
+}

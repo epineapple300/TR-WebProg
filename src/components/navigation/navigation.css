@@ -1,0 +1,206 @@
+.navbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 25px 60px;
+  box-sizing: border-box;
+
+  z-index: 100;
+  font-family: "Montserrat", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.logo {
+  color: rgb(226, 226, 226);
+  font-size: 0.9rem;
+  font-weight: 200;
+  letter-spacing: 5px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a,
+.menu-btn {
+  text-decoration: none;
+  color: white;
+
+  letter-spacing: 3px;
+  font-size: 0.7rem;
+  font-family: "Montserrat", sans-serif;
+
+  transition: 0.3s;
+}
+
+.nav-links a:hover,
+.menu-btn:hover {
+  opacity: 0.6;
+}
+
+.menu-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  display: none;
+
+  position: absolute;
+  top: 100%;
+  left: 0;
+
+  min-width: 220px;
+
+  list-style: none;
+
+  margin: 0;
+  padding: 10px 0;
+
+  background: #f3f1ee;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, .15);
+}
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+.dropdown-menu li {
+  padding: 12px 20px;
+}
+
+.dropdown-menu a {
+  color: black;
+  text-decoration: none;
+
+  font-family: "Playfair Display", serif;
+  letter-spacing: normal;
+  font-size: 13px;
+}
+
+.dropdown-menu a:hover {
+  color: #777;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+
+  background: rgba(0, 0, 0, .45);
+
+  opacity: 0;
+  visibility: hidden;
+
+  transition: .35s;
+
+  z-index: 998;
+}
+
+.overlay.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+
+.side-menu {
+  position: fixed;
+
+  top: 0;
+  right: -420px;
+
+  width: 25%;
+  min-width: 320px;
+  max-width: 420px;
+
+  height: 100vh;
+
+  background: white;
+
+  padding: 45px;
+
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
+
+  transition: right .4s ease;
+
+  z-index: 999;
+
+  box-shadow: -5px 0 25px rgba(0,0,0,.15);
+  font-family: "Montserrat", sans-serif;
+}
+
+.side-menu.active {
+  right: 0;
+}
+
+
+.close-btn {
+  align-self: flex-end;
+
+  background: none;
+  border: none;
+
+  font-size: 28px;
+  cursor: pointer;
+
+  margin-bottom: 35px;
+}
+
+/* Judul */
+
+.side-menu h2 {
+  margin: 0 0 35px;
+  font-size: 20px;
+  letter-spacing: 4px;
+  font-weight: 500;
+}
+
+/* Isi menu */
+
+.side-menu a {
+  color: #222;
+  text-decoration: none;
+
+  font-size: 17px;
+  letter-spacing: 2px;
+
+  margin-bottom: 22px;
+
+  transition: .3s;
+}
+
+.side-menu a:hover {
+  color: #888;
+  padding-left: 10px;
+}
+
+
+.bottom-menu {
+  margin-top: auto;
+
+  border-top: 1px solid #ddd;
+  padding-top: 25px;
+}

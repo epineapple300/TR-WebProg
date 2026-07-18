@@ -1,0 +1,72 @@
+.philosophy{
+    background:#f3f1ee;
+    padding:120px 0;
+}
+
+.hidden {
+    opacity:0;
+    transform:translateY(60px);
+    transition: all 1s ease;
+}
+
+.show {
+    opacity:1;
+    transform:translateY(0);
+}
+
+.philosophy-card{
+    width:80%;
+    margin:auto;
+
+    background:white;
+
+    display: flex;
+    align-items: center;
+
+    margin-right: 40px;
+    padding: 100px;
+    position: relative;
+}
+
+.philosophy-image{
+    width: 45%;
+    margin-left: -275px;
+}
+
+.philosophy-image img{
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.philosophy-content{
+    width: 80%;
+    padding-left: 120px;
+    padding-right: 0px;
+}
+
+.philosophy-content h2{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 40px;
+    font-weight: 100;
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+}
+
+.philosophy-content span{
+    font-family: 'Montserrat', sans-serif;
+    display: block;
+    margin-bottom: 30px;
+    letter-spacing: 5px;
+    font-size: 12px;
+    color:#777;
+    text-transform: uppercase;
+}
+
+.philosophy-content p{
+    font-size: 17px;
+    line-height: 2;
+    color:#444;
+    margin-bottom: 25px;
+    text-align: justify;
+}
